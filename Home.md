@@ -21,6 +21,8 @@ DeathSound is a lightweight, highly customizable utility mod.
 
 ## Commands
 
+Most of these commands are available in the menu aswell.
+
 | Command | Description |
 | :--- | :--- |
 | /deathsound on | Enables the mod entirely. |
